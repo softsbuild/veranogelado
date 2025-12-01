@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>VERANO GELADO</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li class="nav-item"><a href="#produtos" class="nav-link">Produtos</a></li>
+                    <li class="nav-item"><a href="#carrinho" class="nav-link">Carrinho</a></li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Olá! Somos a <span class="highlight">VERANO GELADO</span></h1>
+                <p class="hero-subtitle">Aqui você encontra o frescor que o seu dia pede.</p>
+                <div class="hero-buttons">
+                    <a href="#produtos" class="btn btn-primary">Ver Produtos</a>
+                    <a href="#carrinho" class="btn btn-secondary">Meu Carrinho</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="WhatsApp Image 2025-11-13 at 19.13.50.jpeg" alt="Destaque da Loja" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <h2 class="section-title">Conheça a Loja</h2>
+            <div class="video-wrapper">
+                <iframe src="WhatsApp Video 2025-11-22 at 20.47.35.mp4" allowfullscreen
+                    title="Produção Verano gelado"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre a Empresa</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Somos a VERANO GELADO, empresa de gelatos e smoothies, onde cada sabor é pensado para transformar momentos em
+                        experiências inesquecíveis!
+                        Aqui, você encontra variedade para todos os gostos, desde receitas clássicas que despertam a
+                        nostalgia até combinações exclusivas criadas para quem adora personalização.
+                        </br></br>
+                        Nosso compromisso é oferecer economia de dinheiro sem abrir mão da qualidade, garantindo que
+                        você possa aproveitar seus sorvetes favoritos com tranquilidade e sem pesar
+                        no bolso.
+                        </br></br>
+                        Além disso, propocionamos conforto e convivência: seja para saborear em casa, receber por
+                        delivery ou aproveitar em nossos pontos de venda, tudo é pensado para facilitar
+                        o seu dia.
+                        </br></br>
+                        Acreditamos que sorvete é também bem-estar, diversão e entreterimento, por isso cada produto é
+                        preparado para trazer leveza, alegria e aquele sorriso espontâneo que só
+                        um bom gelatos pode oferecer. </p>
+                    <p>Navegue por nossa seleção de produtos e descubra o sabor que combina com você!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="projects">
+        <div class="container">
+            <h2 class="section-title">Nossos Produtos</h2>
+
+            <div class="projects-grid">
+
+                <!-- Produto 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="dbde4ec2-f955-4607-8f1c-f2064ea765a0.jpg" alt="Produto 1">
+                    </div>
+                    <div class="project-info">
+                        <h3>Smoothe Simples</h3>
+                        <p>Opção mais básica, feita com frutas tradicionais, leite ou água, e açúcar ou mel opcional.
+                        </p>
+                        <p>500 ml</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 22,00 <p>Pode variar de preço com o tamanho</p></span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="1" data-name="Produto Exemplo 1"
+                            data-price="22.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ac372cf2-e5f2-47d7-8731-b90a774ba12d.jpg" alt="Produto 2">
+                    </div>
+                    <div class="project-info">
+                        <h3>Smoothie Especial</h3>
+                        <p>Smoothie com ingredientes mais elaborados, como cobinações de frutas, cremes, leite especial,
+                            toppings simples.</p>
+                        <p>500 ml</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 25,00 <p>Pode variar de preço com o tamanho</p></span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="2" data-name="Produto Exemplo 2"
+                            data-price="25.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="3f02ee57-04f0-4b22-9a8a-b52b423738e9.jpg" alt="Produto 3">
+                    </div>
+                    <div class="project-info">
+                        <h3>Smoothie Ultra Especial</h3>
+                        <p>Linha premium com receitas exclusivas, caldas artesanais e toppings especiais.</p>
+                        <p>500 ml</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 28,00 <p>Pode variar de preço com o tamanho</p></span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="3" data-name="Produto Exemplo 3"
+                            data-price="28.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="gelatos/b648c619-4e88-45ba-a85e-216febb55321.jpg" alt="Produto 4">
+                    </div>
+                    <div class="project-info">
+                        <h3>Gelato Simples</h3>
+                        <p>Sabores tradicionai, base clássica italiana.</p>
+                        <p>3 bola</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 20,00</span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="4" data-name="Produto 4"
+                            data-price="20.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="gelatos/4d1feec1-2d07-498a-abfd-c72403addbd2.jpg" alt="Produto 5">
+                    </div>
+                    <div class="project-info">
+                        <h3>Gelato Simples</h3>
+                        <p>Sabores tradicionai, base clássica italiana.</p>
+                        <p>2 bolas</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 15,00</span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="5" data-name="Produto 5"
+                            data-price="15.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="gelatos/0da04cc3-6a40-49a9-bd68-8aa668ca2f56.jpg" alt="Produto 6">
+                    </div>
+                    <div class="project-info">
+                        <h3>Gelato Especial</h3>
+                        <p>Sabores mais elaborado com ingredientes premium adicionais.</p>
+                        <p>3 bola</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 25,00</span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="6" data-name="Produto 6"
+                            data-price="25.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="gelatos/2f5da235-edb2-4052-9c0d-1033d535aaca.jpg" alt="Produto 7">
+                    </div>
+                    <div class="project-info">
+                        <h3>Gelato Especial</h3>
+                        <p>Sabores mais elaborados com ingredientes premium adicionais.</p>
+                        <p>2 bolas</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 18,00</span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="7" data-name="Produto 7"
+                            data-price="18.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="gelatos/52c7bdea-ff32-4912-982d-c81203f1fc58.jpg" alt="Produto 8">
+                    </div>
+                    <div class="project-info">
+                        <h3>Gelato Ultra Especial</h3>
+                        <p>Linha gourmet com recheios, swirls e texturas elevadas</p>
+                        <p>3 bola</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 30,00</span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="8" data-name="Produto 8"
+                            data-price="30.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 9 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="gelatos/48e835c3-50a5-4612-b716-af4c6d8b0fe0.jpg" alt="Produto 9">
+                    </div>
+                    <div class="project-info">
+                        <h3>Gelato Ultra Especial</h3>
+                        <p>Linha gourmet com recheios, swirls e texturas elevadas</p>
+                        <p>2 bolas</p>
+                        <div class="project-tech"><span class="tech-tag">R$ 22,00</span></div>
+                        <button class="btn btn-primary add-to-cart" data-id="9" data-name="Produto 9"
+                            data-price="22.00">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrinho -->
+    <section id="carrinho" class="contact">
+        <div class="container">
+            <h2 class="section-title">Carrinho de Compras</h2>
+            <div class="contact-content">
+
+                <div class="contact-info">
+                    <h3>Itens no seu carrinho</h3>
+                    <div class="itens-carrinho">
+                        <p>Seu carrinho está vazio.</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Total da Compra</h3>
+                    <div class="total-carrinho">
+                        <p>Total: R$ <span id="valor-total">0,00</span></p>
+                        <button id="finalizar-compra" class="btn btn-primary">Finalizar Compra</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 VERANO GELADO. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
